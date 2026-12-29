@@ -85,10 +85,10 @@ DISABLE_CHANNEL_BUTTON = False     # True = no share button on channel posts
 
 BOTS = [
     {
-        "name": "Bot1",
-        "token": "7694932623:AAG6Ipr6hztqUhG_xVw6JrITFPWqwGo5M-Q",
-        "database_url": "mongodb+srv://Sadacaren4:alpha3720@nakflixtvbot.vtjzajt.mongodb.net/?retryWrites=true&w=majority",
-        "database_name": "nakflixtvbot",
+        "name": "Bot3",
+        "token": "7930935732:AAEUqCuh-JQ7RSBXePptZgiMUb5UiDLv0Yc",
+        "database_url": "mongodb+srv://nakflixtvbot:alpha3720@nakflixlink7bot.68n4z.mongodb.net/?retryWrites=true&w=majority",
+        "database_name": "nakflixlink7bot",
     },
 
     {
@@ -99,10 +99,10 @@ BOTS = [
     },
 
     {
-        "name": "Bot7",
-        "token": "8133651157:AAFmUYe-UxT7NC4A_7LFw5lWsDD1Yid_C6g",
-        "database_url": "mongodb+srv://nakflix254:alpha3720@nakflixlink8bot.5r7ljcz.mongodb.net/?retryWrites=true&w=majority",
-        "database_name": "nakflixlink8bot",
+        "name": "Bot4",
+        "token": "9268935827:AAGxz6DcPJCgsNSxXAX_dK15PaGwaU9250k",
+        "database_url": "mongodb+srv://viko:alpha3720@nakflixlink4bot.lnrea.mongodb.net/?retryWrites=true&w=majority",
+        "database_name": "nakflixlink41bot",
     },
 
     {
