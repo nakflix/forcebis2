@@ -92,10 +92,10 @@ BOTS = [
     },
 
     {
-        "name": "Bot2",
-        "token": "5597141630:AAHFLqexXzy_k0gXWSh4yLGmMDNmk2E5N6o",
-        "database_url": "mongodb+srv://Alpha:Alpha3720@nakflixsharing1bot.9ciac.mongodb.net/?retryWrites=true&w=majority",
-        "database_name": "Nakflixsharing1bot",
+        "name": "Bot9",
+        "token": "8144768594:AAHiorWf8mJNiOM6wqPI2nouDutol3dG0Ro",
+        "database_url": "mongodb+srv://kidderdeafricano:alpha3720@nakflixlink2bot.h4idt.mongodb.net/?retryWrites=true&w=majority",
+        "database_name": "nakflixlink2bot",
     },
 
     {
@@ -106,17 +106,17 @@ BOTS = [
     },
 
     {
-        "name": "Bot8",
-        "token": "7968770374:AAFyhmrxsQJWRmJzGo9B7G1AGNdnU712sTI",
-        "database_url": "mongodb+srv://Alphanakflix:alpha3720@netflixtvshowsbot.wrc5c.mongodb.net/?retryWrites=true&w=majority",
-        "database_name": "netflixtvshowsbot",
+        "name": "Bot5",
+        "token": "8137071088:AAEPFwYhBGodKVTPbBAdfRcw9MoWFq3H55E",
+        "database_url": "mongodb+srv://kidderke8:alpha3720@nakflixlink1bot.u6zva.mongodb.net/?retryWrites=true&w=majority",
+        "database_name": "nakflixlink1bot",
     },
 
     {
-        "name": "Bot11",
-        "token": "9162024155:AAEgwDDAPWqwDCt7JHGa3UfhT4V5csn6tJc",
-        "database_url": "mongodb+srv://Sadacaren4:alpha3720@nakflixtvbot.vtjzajt.mongodb.net/?retryWrites=true&w=majority",
-        "database_name": "nakflixlink11bot",
+        "name": "Bot6",
+        "token": "7646074842:AAHQrsjjkzxtjX32DrQ6WKa6RXmMhcXgaY4",
+        "database_url": "mongodb+srv://bakflixbotestbot:alpha3720@nakflixlink5bot.h7n7u.mongodb.net/?retryWrites=true&w=majority",
+        "database_name": "nakflixlink5bot",
     },
 ]
 
