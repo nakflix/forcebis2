@@ -39,8 +39,8 @@ CHANNEL_ID = -1001755253960
 # Users must join all of these. Add or remove lines freely. [] = disabled.
 FORCE_SUB_CHANNELS = [
     -1001833258305,
+    -1001702435339,
     -1001652563648,
-    -1001868733003,
     -1001578726220,
 ]
 
